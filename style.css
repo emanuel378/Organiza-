@@ -1,0 +1,308 @@
+body {
+  margin: 0;
+  background-color: #fdfdf8;
+  font-family: "Poppins", sans-serif;
+  color: #2e112d;
+}
+
+/* SPLASH */
+/* SPLASH */
+.splash {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #DCDCB3, #b5e8d5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 9999;
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.splash h1 {
+  font-size: 90px;
+  font-weight: 800;
+  color: #2e112d;
+  position: relative;
+  z-index: 2;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.icon {
+  width: 70px;
+  position: absolute;
+  opacity: 0.8;
+}
+.top-left { top: 20px; left: 20px; }
+.top-right { top: 20px; right: 20px; }
+.bottom-left { bottom: 20px; left: 20px; }
+.bottom-right { bottom: 20px; right: 20px; }
+
+.splash.hidden {
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+}
+
+/* SPLASH RESPONSIVO */
+@media (max-width: 1024px) {
+  .splash h1 {
+    font-size: 70px;
+  }
+  .icon {
+    width: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .splash h1 {
+    font-size: 50px;
+  }
+  .icon {
+    width: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .splash h1 {
+    font-size: 35px;
+  }
+  .icon {
+    width: 40px;
+  }
+}
+/* HEADER */
+header {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+header ul {
+    text-decoration: none;
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+header li {
+    text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+header li a {
+  text-decoration: none;
+  color: black; 
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+header li:hover {
+  color: #20c997;
+}
+
+.logo {
+  color: #2e112d;
+  font-weight: 800;
+  font-size: 28px;
+  padding-right: 50px;
+}
+
+/* MAIN */
+main {
+  padding: 100px 25px 50px; /* espaço pro header fixo */
+}
+
+main h2 {
+  color: #2e112d;
+  font-weight: 800;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+/* SOBRE */
+.sobre {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.sobre p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.cards div {
+  flex: 1 1 250px;
+  max-width: 280px;
+  padding: 30px;
+  text-align: center;
+  background: #d9fff1;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards div p {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin-top: 10px;
+  transition: opacity 0.4s ease, max-height 0.4s ease;
+}
+.cards div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+.cards div:hover p {
+  opacity: 1;
+  max-height: 200px;
+}
+
+/* FEEDBACK */
+.feedback, .contato {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.feedback h2, .contato h2 {
+  margin-bottom: 20px;
+  color: #2e112d;
+}
+
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback input, 
+.feedback textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+}
+
+.feedback button {
+  padding: 12px;
+  background: #20c997;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.3s;
+}
+.feedback button:hover {
+  background: #149f7f;
+}
+
+.contato a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #20c997;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.contato a:hover {
+  background: #149f7f;
+}
+
+/* FOOTER */
+footer {
+  background: #30182b;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  font-size: 14px;
+}
+footer a {
+  color: aquamarine;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+/* Cabeçalho responsivo */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+  .logo {
+    padding-right: 0;
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+  header ul {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  header li, header li a {
+    font-size: 14px;
+  }
+}
+
+/* Cards responsivos */
+@media (max-width: 768px) {
+  .cards {
+    gap: 15px;
+  }
+  .cards div {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+/* Feedback e Contato responsivos */
+@media (max-width: 600px) {
+  .feedback, .contato {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+}
+
+/* Footer responsivo */
+@media (max-width: 600px) {
+  footer {
+    padding: 15px 10px;
+    font-size: 12px;
+  }
+}

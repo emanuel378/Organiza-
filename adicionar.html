@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organiza+</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="adicionar.css"></head>
+<body>
+
+    
+<header>
+    <nav>
+      <ul>
+         <li><a href="adicionar.html">Adicionar</a></li>
+        <li><a href="ver.html">Ver lista</a></li>
+        <li><a href="index.html">Sobre</a></li>
+      </ul>
+    </nav>
+    <div class="logo">Organiza+</div>
+  </header>
+   <main>
+    <h1>Lista de Tarefas</h1>
+
+   <div class="adicionarlista">
+    <label for="tarefa">Nome:</label>
+    <input type="text" id="tarefa">
+
+    <label for="categorias">Categoria:</label>
+    <select id="categorias">
+        <option value="escola">Escola</option>
+        <option value="casa">Casa</option>
+        <option value="trabalho">Trabalho</option>
+        <option value="pessoal">Pessoal</option>
+    </select>
+
+    <div class="status-group">
+  <p><strong>Prazo:</strong></p>
+  <label><input type="radio" name="prazo" value="lp"> Longo prazo</label>
+  <label><input type="radio" name="prazo" value="cp"> Curto prazo</label>
+</div>
+
+<div class="status-group">
+  <p><strong>Status:</strong></p>
+  <label><input type="radio" name="status" value="adm"> Em andamento</label>
+  <label><input type="radio" name="status" value="clc"> Concluída</label>
+</div>
+<button onclick="adicionar()">Adicionar</button>
+</div>
+   </main>
+
+ <footer>
+    <p>© 2025 Organiza+ — Desenvolvido por Emanuel Messias Vieira De Araújo</p>
+    <p>
+      <a href="https://github.com/emanuel378" target="_blank">GitHub</a> |
+      <a href="mailto:seuemail@email.com">Email</a>
+    </p>
+  </footer>
+
+  <script src="adicionar.js"></script>
+</body>
+</html>
