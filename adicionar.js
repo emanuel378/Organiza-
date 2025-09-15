@@ -16,7 +16,7 @@ function adicionar() {
             statu: status
         };
         
-       let lista = JSON.parse.
+        let lista = JSON.parse(localStorage.getItem('tarefas')) || [];
 
       
         lista.push(tarefa);
